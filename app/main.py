@@ -8,6 +8,8 @@ from app.database import init_database
 from app.schemas import PatientSummary, VitalCreate, VitalRecord
 from app.services import create_vital_record, get_patient_summary, get_patient_vitals
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="Patient Vitals API",
     description="REST API for validating, storing, retrieving, and summarizing synthetic patient vitals.",
